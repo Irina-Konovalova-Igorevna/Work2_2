@@ -1,7 +1,7 @@
 public class BonusMilesService {
-    int formula = 20;
 
     public int calculate(int price) {
+        int formula = 20;
         return price / formula;
     }
 }
